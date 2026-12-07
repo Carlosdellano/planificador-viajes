@@ -1,0 +1,115 @@
+web;tipo;nombre;ida;vuelta;precio;precio_total
+eDreams;vuelo;Ryanair;21:55-00:20;09:00-11:35;86.0;172.0
+eDreams;vuelo;Wizz Air Malta;20:40-23:10;06:00-08:40;91.0;182.0
+eDreams;vuelo;Wizz Air Malta;20:40-23:10;17:15-19:55;91.0;182.0
+eDreams;vuelo;Ryanair;21:55-00:20;20:10-22:45;96.0;192.0
+Vueling;vuelo;Vueling;21:50-00:15;14:45-17:20;114.0;228.0
+Vueling;vuelo;Vueling;21:50-00:15;16:20-18:55;114.0;228.0
+Vueling;vuelo;Vueling;10:15-12:40;14:45-17:20;137.0;274.0
+Vueling;vuelo;Vueling;10:15-12:40;16:20-18:55;137.0;274.0
+Vueling;vuelo;Vueling;13:05-15:30;14:45-17:20;137.0;274.0
+Vueling;vuelo;Vueling;13:05-15:30;16:20-18:55;137.0;274.0
+Vueling;vuelo;Vueling;15:45-18:10;14:45-17:20;137.0;274.0
+Vueling;vuelo;Vueling;15:45-18:10;16:20-18:55;137.0;274.0
+Vueling;vuelo;Vueling;21:50-00:15;12:00-14:35;137.0;274.0
+Vueling;vuelo;Vueling;21:50-00:15;19:00-21:35;137.0;274.0
+Vueling;vuelo;Vueling;08:45-11:10;14:45-17:20;160.0;320.0
+Vueling;vuelo;Vueling;08:45-11:10;16:20-18:55;160.0;320.0
+Vueling;vuelo;Vueling;10:15-12:40;12:00-14:35;160.0;320.0
+Vueling;vuelo;Vueling;10:15-12:40;19:00-21:35;160.0;320.0
+Vueling;vuelo;Vueling;11:30-13:55;14:45-17:20;160.0;320.0
+Vueling;vuelo;Vueling;11:30-13:55;16:20-18:55;160.0;320.0
+Vueling;vuelo;Vueling;13:05-15:30;12:00-14:35;160.0;320.0
+Vueling;vuelo;Vueling;13:05-15:30;19:00-21:35;160.0;320.0
+Vueling;vuelo;Vueling;15:45-18:10;12:00-14:35;160.0;320.0
+Vueling;vuelo;Vueling;15:45-18:10;19:00-21:35;160.0;320.0
+Vueling;vuelo;Vueling;17:05-19:30;14:45-17:20;160.0;320.0
+Vueling;vuelo;Vueling;17:05-19:30;16:20-18:55;160.0;320.0
+Vueling;vuelo;Vueling;21:50-00:15;07:30-10:05;160.0;320.0
+Vueling;vuelo;Vueling;08:45-11:10;12:00-14:35;183.0;366.0
+Vueling;vuelo;Vueling;08:45-11:10;19:00-21:35;183.0;366.0
+Vueling;vuelo;Vueling;10:15-12:40;07:30-10:05;183.0;366.0
+Vueling;vuelo;Vueling;11:30-13:55;12:00-14:35;183.0;366.0
+Vueling;vuelo;Vueling;11:30-13:55;19:00-21:35;183.0;366.0
+Vueling;vuelo;Vueling;13:05-15:30;07:30-10:05;183.0;366.0
+Vueling;vuelo;Vueling;15:45-18:10;07:30-10:05;183.0;366.0
+Vueling;vuelo;Vueling;17:05-19:30;12:00-14:35;183.0;366.0
+Vueling;vuelo;Vueling;17:05-19:30;19:00-21:35;183.0;366.0
+Vueling;vuelo;Vueling;21:50-00:15;22:55-08:05;203.0;406.0
+Vueling;vuelo;Vueling;08:45-11:10;07:30-10:05;206.0;412.0
+Vueling;vuelo;Vueling;11:30-13:55;07:30-10:05;206.0;412.0
+Vueling;vuelo;Vueling;17:05-19:30;07:30-10:05;206.0;412.0
+Vueling;vuelo;Vueling;21:50-00:15;09:40-17:55;211.0;422.0
+Vueling;vuelo;Vueling;21:50-00:15;09:40-18:55;211.0;422.0
+Vueling;vuelo;Vueling;21:50-00:15;22:55-08:55;214.0;428.0
+Vueling;vuelo;Vueling;21:50-00:15;22:55-09:45;225.0;450.0
+Vueling;vuelo;Vueling;10:15-12:40;22:55-08:05;226.0;452.0
+Vueling;vuelo;Vueling;13:05-15:30;22:55-08:05;226.0;452.0
+Vueling;vuelo;Vueling;15:45-18:10;22:55-08:05;226.0;452.0
+Vueling;vuelo;Vueling;10:15-12:40;09:40-17:55;234.0;468.0
+Vueling;vuelo;Vueling;10:15-12:40;09:40-18:55;234.0;468.0
+Vueling;vuelo;Vueling;13:05-15:30;09:40-17:55;234.0;468.0
+Vueling;vuelo;Vueling;13:05-15:30;09:40-18:55;234.0;468.0
+Vueling;vuelo;Vueling;15:45-18:10;09:40-17:55;234.0;468.0
+Vueling;vuelo;Vueling;15:45-18:10;09:40-18:55;234.0;468.0
+Vueling;vuelo;Vueling;10:15-12:40;22:55-08:55;237.0;474.0
+Vueling;vuelo;Vueling;13:05-15:30;22:55-08:55;237.0;474.0
+Vueling;vuelo;Vueling;15:45-18:10;22:55-08:55;237.0;474.0
+Vueling;vuelo;Vueling;21:50-00:15;11:45-17:55;239.0;478.0
+Vueling;vuelo;Vueling;21:50-00:15;11:45-18:55;239.0;478.0
+Vueling;vuelo;Vueling;10:15-12:40;22:55-09:45;248.0;496.0
+Vueling;vuelo;Vueling;13:05-15:30;22:55-09:45;248.0;496.0
+Vueling;vuelo;Vueling;15:45-18:10;22:55-09:45;248.0;496.0
+Vueling;vuelo;Vueling;08:45-11:10;22:55-08:05;249.0;498.0
+Vueling;vuelo;Vueling;11:30-13:55;22:55-08:05;249.0;498.0
+Vueling;vuelo;Vueling;17:05-19:30;22:55-08:05;249.0;498.0
+Vueling;vuelo;Vueling;08:45-11:10;09:40-17:55;257.0;514.0
+Vueling;vuelo;Vueling;08:45-11:10;09:40-18:55;257.0;514.0
+Vueling;vuelo;Vueling;11:30-13:55;09:40-17:55;257.0;514.0
+Vueling;vuelo;Vueling;11:30-13:55;09:40-18:55;257.0;514.0
+Vueling;vuelo;Vueling;17:05-19:30;09:40-17:55;257.0;514.0
+Vueling;vuelo;Vueling;17:05-19:30;09:40-18:55;257.0;514.0
+Vueling;vuelo;Vueling;08:45-11:10;22:55-08:55;260.0;520.0
+Vueling;vuelo;Vueling;11:30-13:55;22:55-08:55;260.0;520.0
+Vueling;vuelo;Vueling;17:05-19:30;22:55-08:55;260.0;520.0
+Vueling;vuelo;Vueling;10:15-12:40;11:45-17:55;262.0;524.0
+Vueling;vuelo;Vueling;10:15-12:40;11:45-18:55;262.0;524.0
+Vueling;vuelo;Vueling;13:05-15:30;11:45-17:55;262.0;524.0
+Vueling;vuelo;Vueling;13:05-15:30;11:45-18:55;262.0;524.0
+Vueling;vuelo;Vueling;15:45-18:10;11:45-17:55;262.0;524.0
+Vueling;vuelo;Vueling;15:45-18:10;11:45-18:55;262.0;524.0
+Vueling;vuelo;Vueling;08:45-11:10;22:55-09:45;271.0;542.0
+Vueling;vuelo;Vueling;11:30-13:55;22:55-09:45;271.0;542.0
+Vueling;vuelo;Vueling;17:05-19:30;22:55-09:45;271.0;542.0
+Vueling;vuelo;Vueling;08:45-11:10;11:45-17:55;285.0;570.0
+Vueling;vuelo;Vueling;08:45-11:10;11:45-18:55;285.0;570.0
+Vueling;vuelo;Vueling;11:30-13:55;11:45-17:55;285.0;570.0
+Vueling;vuelo;Vueling;11:30-13:55;11:45-18:55;285.0;570.0
+Vueling;vuelo;Vueling;17:05-19:30;11:45-17:55;285.0;570.0
+Vueling;vuelo;Vueling;17:05-19:30;11:45-18:55;285.0;570.0
+Airbnb;alojamiento;Habitación en Roma;;;118.0;118.0
+Airbnb;alojamiento;Habitación en Esquilino;;;133.0;133.0
+Airbnb;alojamiento;Habitación en Ostiense;;;155.0;155.0
+Airbnb;alojamiento;Habitación en Roma;;;158.0;158.0
+Airbnb;alojamiento;Bed & breakfast en Esquilino;;;166.0;166.0
+Airbnb;alojamiento;Habitación en Esquilino;;;173.0;173.0
+Airbnb;alojamiento;Habitación en Roma;;;178.0;178.0
+Airbnb;alojamiento;Apartamento en Prati;;;184.0;184.0
+Airbnb;alojamiento;Habitaciones en Roma;;;198.0;198.0
+Airbnb;alojamiento;Habitación en Roma;;;198.0;198.0
+Airbnb;alojamiento;Habitación en Roma;;;208.0;208.0
+Airbnb;alojamiento;Habitación en Roma;;;218.0;218.0
+Airbnb;alojamiento;Habitación compartida en Roma;;;228.0;228.0
+HomeToGo;alojamiento;70 m² apartamento ∙ 5 personas ∙ 2 habitaciones;;;392.0;392.0
+HomeToGo;alojamiento;45 m² apartamento ∙ 2 personas ∙ 1 habitación;;;393.0;393.0
+HomeToGo;alojamiento;70 m² apartamento ∙ 4 personas ∙ 2 habitaciones;;;394.0;394.0
+HomeToGo;alojamiento;70 m² apartamento ∙ 4 personas ∙ 1 habitación;;;492.0;492.0
+HomeToGo;alojamiento;Apartamento ∙ 2 personas ∙ 1 habitación;;;536.0;536.0
+HomeToGo;alojamiento;72 m² apartamento ∙ 6 personas ∙ 2 habitaciones;;;561.0;561.0
+HomeToGo;alojamiento;60 m² apartamento ∙ 5 personas ∙ 2 habitaciones;;;569.0;569.0
+HomeToGo;alojamiento;75 m² apartamento ∙ 4 personas ∙ 1 habitación;;;584.0;584.0
+HomeToGo;alojamiento;35 m² apartamento ∙ 4 personas ∙ 1 habitación;;;629.0;629.0
+HomeToGo;alojamiento;120 m² apartamento ∙ 4 personas ∙ 2 habitaciones;;;649.0;649.0
+HomeToGo;alojamiento;70 m² apartamento ∙ 5 personas ∙ 1 habitación;;;697.0;697.0
+HomeToGo;alojamiento;90 m² apartamento ∙ 8 personas ∙ 2 habitaciones;;;737.0;737.0
+HomeToGo;alojamiento;90 m² apartamento ∙ 7 personas ∙ 2 habitaciones;;;833.0;833.0
