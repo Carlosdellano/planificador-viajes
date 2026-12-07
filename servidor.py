@@ -11,12 +11,12 @@ from socket import *
 def abrir_navegador():
     # Chrome con ventana: las webs no dejan entrar a un navegador sin ventana
     driver = webdriver.Chrome()
-    driver.implicitly_wait(0)                          # sin esperas ocultas: las esperas se hacen con WebDriverWait
+    driver.implicitly_wait(0)
     return driver
 
 
 def esperar(driver, condicion, segundos=40):
-    # Espera hasta que se cumpla la condición (como mucho 'segundos' segundos)
+    # Espera hasta que se cumpla la condición
     wait = WebDriverWait(driver, timeout=segundos)
     wait.until(condicion)
 
@@ -402,12 +402,20 @@ def atender_peticion(recibido):
         return "ERROR;Fechas, personas o presupuesto no válidos"
     if vuelta <= ida or personas <= 0 or presupuesto <= 0:
         return "ERROR;La vuelta debe ser posterior a la ida y los números mayores que cero"
-    return "OK\n" + planificar(origen, destino, ida, vuelta, personas, presupuesto)
+    try:
+        return "OK\n" + planificar(origen, destino, ida, vuelta, personas, presupuesto)
+    except Exception as e:
+        # si algo falla durante la búsqueda, el servidor avisa al cliente y sigue funcionando
+        return "ERROR;Fallo durante la búsqueda: " + str(e).split("\n")[0]
 
 
-# --- Servidor TCP (misma estructura que en la práctica 8) ---
+# --- Servidor TCP: espera peticiones en el puerto 10000 ---
 socket_servidor = socket(AF_INET, SOCK_STREAM)
-socket_servidor.bind(('', 10000))
+try:
+    socket_servidor.bind(('', 10000))
+except OSError:
+    print("El puerto 10000 ya está en uso. ¿Hay otro servidor.py abierto?")
+    exit()
 socket_servidor.listen()
 print("Servidor del planificador escuchando en el puerto 10000...")
 

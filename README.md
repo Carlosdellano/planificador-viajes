@@ -39,6 +39,12 @@ Abrir dos terminales en la carpeta del proyecto.
 
 Para usar un servidor en otro ordenador, cambiar `SERVIDOR = 'localhost'` en `cliente.py` por la IP de ese ordenador.
 
+### Problemas frecuentes
+
+- **«No se puede conectar con el servidor»**: el servidor no está en marcha. Arrancar primero `python servidor.py`.
+- **«El puerto 10000 ya está en uso»**: ya hay otro `servidor.py` abierto. Cerrar esa ventana o usar la que ya está abierta.
+- **No sale nada de una web**: alguna web puede tardar o cambiar su página; el programa sigue con las demás.
+
 ## Mensajes entre cliente y servidor
 
 Petición (texto, campos separados por `;`, fechas AAAA-MM-DD):

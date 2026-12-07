@@ -48,7 +48,11 @@ presupuesto = pedir_numero("Presupuesto total en euros: ", float)
 # --- 2. Enviar la petición al servidor por TCP ---
 peticion = f"BUSCAR;{origen};{destino};{ida};{vuelta};{personas};{presupuesto}"
 socket_cliente = socket(AF_INET, SOCK_STREAM)
-socket_cliente.connect((SERVIDOR, PUERTO))
+try:
+    socket_cliente.connect((SERVIDOR, PUERTO))
+except Exception:
+    print(f"\nNo se puede conectar con el servidor ({SERVIDOR}, puerto {PUERTO}). ¿Está en marcha servidor.py?")
+    exit()
 socket_cliente.send(peticion.encode())
 print("\nPetición enviada:", peticion)
 print("Esperando la respuesta del servidor (tarda alrededor de un minuto)...")
